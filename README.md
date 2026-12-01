@@ -88,6 +88,48 @@ Giao diện hướng đến sự trang trọng, dễ sử dụng và phù hợp 
 8. Cài đặt biểu tượng website.
 9. Kiểm tra hoạt động của hệ thống.
 
+## Hình ảnh giao diện website
+
+### Trang chủ
+
+![Trang chủ](screenshots/trang-chu.png)
+
+### Trang giới thiệu
+
+![Giới thiệu](screenshots/gioi-thieu.png)
+
+### Kiến trúc nhà cổ miền Bắc
+
+![Miền Bắc](screenshots/mien-bac.png)
+
+### Kiến trúc nhà cổ miền Trung
+
+![Miền Trung](screenshots/mien-trung.png)
+
+### Kiến trúc nhà cổ miền Nam
+
+![Miền Nam](screenshots/mien-nam.png)
+
+### Thư viện hình ảnh
+
+![Thư viện](screenshots/thu-vien.png)
+
+### Bảo tồn di sản
+
+![Bảo tồn](screenshots/bao-ton.png)
+
+### Trang liên hệ
+
+![Liên hệ](screenshots/lien-he.png)
+
+### Giao diện điện thoại
+
+![Mobile](screenshots/mobile.png)
+
+### Chức năng tìm kiếm
+
+![Tìm kiếm](screenshots/tim-kiem.png)
+
 ## 10. Hướng phát triển
 
 - Bổ sung thêm tư liệu kiến trúc nhà cổ.
